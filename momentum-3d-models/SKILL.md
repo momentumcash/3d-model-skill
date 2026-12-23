@@ -15,6 +15,8 @@ Read the project's context, lessons, and established style first. Reuse `STYLE.m
 
 Gather 4–8 real photos of the object, animal, or real-world analog: different angles and close-ups of defining parts. Record source links and what each image proves in `refs/real/SOURCES.md`. Count repeat units (spokes, louvers, feathers), estimate proportions, and check how parts actually meet or move. Don't copy brands or logos onto the model.
 
+For any car, truck or other wheeled vehicle, read [the car card](prompts/car.md) first and give it to the builder and every critic. It holds the car build rules and 5 PASS / FAIL gates.
+
 ## 2. Generate and approve the target
 
 Use ChatGPT image generation with the real references attached. Keep one coherent design across front, rear, side, top, and three-quarter views; add close-ups and an exploded diagram when joins or moving parts matter. [Reference prompts](prompts/reference-images.md) explain what to request. Distinguish real photos, generated design targets, and actual Blender renders. If image generation is unavailable, say so; proceed only with user-approved alternatives, not an invented reference or a render of your own blockout.
@@ -33,7 +35,7 @@ Inspect silhouettes and structure even when the scores pass: stance, weight, pan
 
 Add detail to the features viewers actually see. Model physical details that affect silhouette, shading or parallax; bake microdetail when that preserves the look in Roblox. Give rubber, glass, paint, skin, and metal distinct roughness and believable thickness or recesses. Light like a real product without hiding seams. Inspect close crops and off-axis views as well as the phone-size player view. For a light asset on a white stage, use edge lighting and a contact shadow so it still reads.
 
-Have a fresh critic review actual renders against real references and the approved target using [the critic prompt](prompts/critic.md). Compare the previous version and candidate at the same angle. The lead checks the images and decides PASS, not just the scores. Require every applicable axis ≥8/10. On repeated misses, change the technique rather than tuning the same knobs; after four stalled rounds, give the honest blocker and next step. Save actionable feedback with the project when requested; make each concern a concrete check before advancing.
+Have fresh, read-only critics review actual renders against real references and the approved target using [the critic prompt](prompts/critic.md). Give each critic one lane: SHAPE at the clay gate, FINISH here, BUILD at export. Medium effort is enough. Each returns at most 5 proven findings and a SHIP, GATE or BLOCK verdict; fix those and the "Also seen" list in one pass, then run each "Proves it's fixed" check. Compare the previous version and candidate at the same angle. The lead opens the cited evidence and decides PASS, not just the scores. Require every applicable axis ≥8/10. On repeated misses, change the technique rather than tuning the same knobs; after four stalled rounds, give the honest blocker and next step. Save actionable feedback with the project when requested; make each concern a concrete check before advancing.
 
 ## 5. Export and verify in Roblox
 
