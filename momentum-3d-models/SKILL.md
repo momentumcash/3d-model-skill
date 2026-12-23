@@ -21,11 +21,13 @@ For any car, truck or other wheeled vehicle, read [the car card](prompts/car.md)
 
 Use ChatGPT image generation with the real references attached. Keep one coherent design across front, rear, side, top, and three-quarter views; add close-ups and an exploded diagram when joins or moving parts matter. [Reference prompts](prompts/reference-images.md) explain what to request. Distinguish real photos, generated design targets, and actual Blender renders. If image generation is unavailable, say so; proceed only with user-approved alternatives, not an invented reference or a render of your own blockout.
 
-Resolve disagreements between angles in [the spec](templates/SPEC.md). Log part count, scale, joins, pivots, and any intentional departure from the photo. Show the reference sheet and wait for approval by the user or their explicitly delegated lead. An approved reference is not approval of the finished model.
+Check that the views agree on length, part positions and part count, and redraw any view that doesn't. Name one master view, normally the side; for cars, the approved three-quarter picture settles how it looks. Resolve what's left in [the spec](templates/SPEC.md). Log part count, scale, joins, pivots, and any intentional departure from the photo. Show the reference sheet and wait for approval by the user or their explicitly delegated lead. An approved reference is not approval of the finished model.
 
 ## 3. Build gray clay, then check the silhouette
 
 Build editable geometry in Blender first. Set origins, scale, facing, part splits, pivots, contact points, and the major forms now. The [example Blender script](scripts/blender_template.py) is a smoke test and starting point, not a required modeling technique or a quality ceiling. Save versioned checkpoints.
+
+Messy meshes (AI image-to-3D, sculpts, scans) need a cleanup pass: remesh or decimate to the triangle budget, weighted normals, fresh UVs, then bake the old detail onto the new mesh. Re-run the silhouette check after; IoU must not drop more than 0.02. Clean kit-built parts can skip this.
 
 Render the actual untextured model at the reference camera angles with matching scale and perspective. Compare side, front, rear, top, and three-quarter, plus the player or showcase view. Where masks are comparable, log silhouette IoU: target-only red means missing shape, model-only blue/cyan means excess. Aim for ≥0.90 side and ≥0.85 for each other measured view. No large unexplained mismatch; misaligned or inconsistent references make scores invalid, not grounds to waive a visual failure.
 
