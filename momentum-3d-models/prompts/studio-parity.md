@@ -21,6 +21,7 @@ Looks great in Blender, falls apart in Studio = usually a translation problem, n
 | Emissive mask | its own grayscale image. Black = no glow |
 
 - **AlphaMode, the four real choices:** `Opaque` for solid bodies · `Transparency` for grilles, feathers and leaves · `Overlay` lets the part's own color show through the clear areas, it does **not** cut holes · `TintMask` for recolorable areas. There is no "Cutout" mode.
+- **See-through edges:** with `Transparency`, keep the MeshPart's own Transparency at 0 for crisp cutouts that sort properly. Set it to 0.02 or more only for soft fades; those can layer wrong.
 - UV islands get extra margin, and detail density stays even across parts, so seams don't bleed at a distance.
 - Size textures to the object: about 256 for 5 studs, 512 for 10, 1024 for 20. Go bigger only for a hero seen up close.
 - Blender-only looks (clearcoat, real refraction, procedural nodes) get baked into these maps or dropped.
