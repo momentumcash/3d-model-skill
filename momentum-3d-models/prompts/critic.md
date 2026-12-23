@@ -32,7 +32,7 @@ Score each applicable axis from 0–10: silhouette/proportions, construction log
 
 ## Build gate
 
-Use numbers printed by a script: triangles per mesh against the budget (under 20,000), inside-out faces, loose or floating parts, bones without weights, scale and pivots. Compare the export or Studio screenshot with the render from the same angle.
+Use numbers printed by a script: triangles per mesh against the budget (under 20,000), inside-out faces, loose or floating parts, bones without weights, scale and pivots. Read [the Studio parity card](studio-parity.md) and judge its proof sheet: the same angles in Blender and Studio. Report only mismatches visible in the Studio capture. No Studio capture means UNVERIFIED.
 
 ## Report
 

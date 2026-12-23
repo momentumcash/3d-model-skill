@@ -16,6 +16,6 @@ Ask your agent:
 
 > Use momentum-3d-models to build an original realistic arcade cabinet for Roblox. Show me the reference sheet first.
 
-The [skill](momentum-3d-models/SKILL.md) includes the phase gates, [reference prompts](momentum-3d-models/prompts/reference-images.md), [critic checklist](momentum-3d-models/prompts/critic.md), a [car card](momentum-3d-models/prompts/car.md) with 5 pass/fail gates, brief templates and a sample Blender script. If image generation or Studio isn't available, the agent should say which step it couldn't verify.
+The [skill](momentum-3d-models/SKILL.md) includes the phase gates, [reference prompts](momentum-3d-models/prompts/reference-images.md), [critic checklist](momentum-3d-models/prompts/critic.md), a [car card](momentum-3d-models/prompts/car.md) with 5 pass/fail gates, a [Studio parity card](momentum-3d-models/prompts/studio-parity.md) so it looks the same in Roblox as in Blender, brief templates and a sample Blender script. If image generation or Studio isn't available, the agent should say which step it couldn't verify.
 
 MIT license.
